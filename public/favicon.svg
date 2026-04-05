@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<rect width="256" height="256" fill="#000000"/>
+<path d="M128 200L80 56h30l18 72l18-72h30L128 200z" fill="#ef4444"/>
+<path d="M128 180L95 70h20l13 52l13-52h20L128 180z" fill="#000000"/>
+<polygon points="128,56 108,56 128,120 148,56" fill="#ef4444"/>
+<polygon points="70,56 50,56 128,220 148,170" fill="#ef4444"/>
+<polygon points="186,56 206,56 128,220 108,170" fill="#ef4444"/>
+</svg>
